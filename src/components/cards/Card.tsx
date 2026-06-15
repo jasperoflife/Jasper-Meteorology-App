@@ -1,0 +1,18 @@
+ 
+import { type ReactNode } from 'react'
+
+type Props = {
+    children: ReactNode
+    title: string
+    childrenClassName?: string
+}
+
+export default function Card({children, title, childrenClassName}: Props) {
+  return (
+
+    <div className='p-4 rounded-xl bg-linear-to-br from-card to-card/60 bg-card shadow-md flex flex-col gap-4'>
+        <h2>{title}</h2>
+        <div className={childrenClassName}>{children}</div>
+    </div>
+  )
+}
